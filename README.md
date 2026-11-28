@@ -18,8 +18,8 @@ Analysis of telecom customer data using Microsoft Excel to summarize key metrics
 
 ## Visualizations
 
-![Plan Distribution](توزيع انواع الباقات.png)
+![Plan Distribution](pie_chart.png)
 
-![Data Usage by City](استهلاك الانترنت حسب المدينة.png)
+![Data Usage by City](city_chart.png)
 
-![Data Usage by Plan](مقارنة استهلاك الانترنت حسب الباقة.png)
+![Data Usage by Plan](plan_chart.png)
