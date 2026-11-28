@@ -23,3 +23,12 @@ Analysis of telecom customer data using Microsoft Excel to summarize key metrics
 ![Data Usage by City](city_chart.png)
 
 ![Data Usage by Plan](plan_chart.png)
+
+
+## Tools & Skills Used
+* **Microsoft Excel:** Data organization, sorting and filtering, summary metrics, and chart creation.
+* **Data Analysis:** Identifying key patterns such as plan popularity, average billing, highest usage, and city distribution.
+
+## الأدوات والمهارات المستخدمة
+* **Microsoft Excel:** تنظيم البيانات، الفرز والتصفية، حساب المؤشرات الملخصة، وإنشاء الرسوم البيانية.
+* **تحليل البيانات:** استخلاص أبرز النتائج حول توزيع الباقات، متوسط الفاتورة، أعلى استهلاك، وتوزيع العملاء حسب المدن.
