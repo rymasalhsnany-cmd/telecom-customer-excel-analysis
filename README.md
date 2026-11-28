@@ -17,6 +17,6 @@ Analysis of telecom customer data using Microsoft Excel to summarize key metrics
 * **أكثر المدن بعدد العملاء:** **الدمام** و**جدة** بالتساوي.
 
 ## Visualizations
-![Plan Distribution](توزيع أنواع الباقات.png)
-![Data Usage by City](استهلاك الإنترنت حسب المدينة.png)
-![Data Usage by Plan](مقارنة استهلاك الإنترنت حسب الباقة.png)
+![Plan Distribution](توزيع انواع الباقات.png)
+![Data Usage by City](استهلاك الانترنت حسب المدينة.png)
+![Data Usage by Plan](مقارنة استهلاك الانترنت حسب الباقة.png)
